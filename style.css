@@ -1,5 +1,5 @@
 /* AI Safety ANU placeholder. Brand: black ground, white letters,
-   gold (#BE8A12) used for lines only, Poppins Medium for supporting text. */
+   orange (#DB7B01) used for lines only, Poppins Medium for supporting text. */
 
 @font-face {
   font-family: "Poppins";
@@ -63,13 +63,13 @@ p {
 a {
   color: #ffffff;
   text-decoration: underline;
-  text-decoration-color: #be8a12;
+  text-decoration-color: #db7b01;
   text-decoration-thickness: 2px;
   text-underline-offset: 0.25em;
 }
 
 a:focus-visible {
-  outline: 2px solid #be8a12;
+  outline: 2px solid #db7b01;
   outline-offset: 3px;
 }
 
