@@ -239,6 +239,9 @@ def main():
     for name, letters, ground in (("black", WHITE, BLACK), ("white", INK, WHITE)):
         both("lockup-1600x480-" + name, framed(wordmark(letters), 1600, 480, ground, 1200))
         both("banner-1500x500-" + name, framed(wordmark(letters, url=True), 1500, 500, ground, 960))
+        # Cover: for profile headers that crop the image and lay an avatar over a corner.
+        # The wordmark stays inside the middle 46% of the width and 34% of the height.
+        both("cover-2400x800-" + name, framed(wordmark(letters), 2400, 800, ground, 1100))
 
     # Favicon: same mark, fitted to the square instead of the circle.
     favicon = avatar(WHITE, BLACK, margin=7)
