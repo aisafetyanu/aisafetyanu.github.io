@@ -62,6 +62,7 @@ ANU
 | `*-transparent-all-white`, `*-transparent-all-black` | Single colour |
 | `lockup-1600x480-black`, `lockup-1600x480-white` | Wordmark centred on a 1600 x 480 frame |
 | `banner-1500x500-black`, `banner-1500x500-white` | Wordmark and web address on a 1500 x 500 frame |
+| `cover-2400x800-black`, `cover-2400x800-white` | Wordmark small and centred on a 2400 x 800 frame, with wide clear margins, for profile headers that crop the image or overlap it with an avatar |
 | `favicon.svg`, `favicon-16` to `favicon-512` | Favicon at 16, 32, 48, 180, 192 and 512 px |
 
 Elsewhere in this repository, built from the same source:
