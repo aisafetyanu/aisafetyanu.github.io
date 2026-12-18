@@ -123,7 +123,7 @@ def avatar(letters, ground=None, line=LINE, size=1024, margin=None):
     rect = '<rect width="100" height="100" fill="%s"/>' % ground if ground else ""
     return (
         '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="%d" height="%d" '
-        'role="img" aria-label="AIS ANU">%s\n'
+        'role="img" aria-label="AISANU">%s\n'
         '<path d="%s" fill="%s"/>\n<path d="%s" fill="%s"/>\n'
         '<path d="%s" fill="none" stroke="%s" stroke-width="%s"/>\n</svg>'
         % (size, size, rect, d1, letters, d2, letters, path, line, num(weight)))
