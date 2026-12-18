@@ -31,12 +31,10 @@ In the logo files all letters are outlines, so no font is needed to display them
 
 ## The marks
 
-- **Avatar:** "AIS" stacked over "ANU". A line runs between the two words, turns through a quarter-circle corner and rises beside the S. The content fits inside a circle, so it can be cropped round.
+- **Avatar:** "AISANU" on two lines, "AIS" over "ANU". A line runs between the two lines of letters, turns through a quarter-circle corner and rises beside the S. The content fits inside a circle, so it can be cropped round.
 - **Favicon:** the same mark, fitted to the square.
 - **Wordmark:** "AI Safety" underlined by the same line, which turns up after the y; "ANU" sits to the right of the vertical. The tagline sits beneath, the same width as "AI Safety".
 - **Banner:** the wordmark with the web address beneath "ANU".
-
-In the logo the abbreviation is set as "AIS" and "ANU", not as one word.
 
 Plain-text version:
 
